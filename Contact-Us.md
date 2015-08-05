@@ -1,13 +1,9 @@
-ICS491-LulzSec-SDLProj
-Email: uhmanoaasq@gmail.com
+ICS491-LulzSec-SDLProj at uhmanoaasq@gmail.com
 
 The following people were responsible for this Project:
 
-Spencer Bishop
-Email: bishops@hawaii.edu
+* Spencer Bishop at bishops@hawaii.edu
 
-Quynh-Tram Nguyen
-Email: jennyn5354@gmail.com
+* Quynh-Tram Nguyen at jennyn5354@gmail.com
 
-Andy Omori
-Email: andyho@hawaii.edu
+* Andy Omori at andyho@hawaii.edu
