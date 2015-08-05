@@ -1,4 +1,5 @@
 ICS491-LulzSec-SDLProj
+Email: uhmanoaasq@gmail.com
 
 The following people were responsible for this Project:
 
