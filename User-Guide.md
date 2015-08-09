@@ -1,11 +1,13 @@
 How to use the PlayStation 4 Database
 
-1. Login to the program.
+1. Start program.
 
-2. You will be given a User-Interface showing the PlayStation 4 Database.
+![](http://i.imgur.com/MWHRjAT.png)
 
-3. If you want to search for a game by name, you can type it in the name field to search directly.
+2.Enter correct credentials to successfully connect to the program.
 
-4. There are also different options to choose from each search box from year released, genre, developer, and/or publisher.
+![](http://i.imgur.com/gkMuNNG.png)
 
-5.  Hit the search button and a window will pop up displaying the results you put.
+2. You will be given a User-Interface showing the PlayStation 4 Database showing a list of all games released in North America.
+
+![](http://i.imgur.com/waB4XAa.png)
